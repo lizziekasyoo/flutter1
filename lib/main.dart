@@ -70,7 +70,7 @@ class _MyAppState extends State<MyApp> {
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.person),
-              label: 'Profile',
+              label: 'Profiles',
             ),
             BottomNavigationBarItem(
               icon: Icon(Icons.settings),
